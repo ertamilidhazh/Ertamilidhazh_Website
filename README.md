@@ -82,6 +82,10 @@ All text comes from `Er Idhazh 19-10-2026.docx`, with these later changes:
   - The footer reads "© 2026 ஏர் – தமிழ் இதழ்".
 - The editorial board shows names, roles and affiliations only. Personal emails and phone numbers are deliberately not published; the magazine's email is the public contact.
 - Subscription prices and the journal "type" line were removed on request (November 2026).
+- December 2026, on request:
+  - The ₹200 submission fee was removed; the site now says submitting and publishing are free.
+  - The submission box shows the monthly deadline (end of the second week) and that poetry collections are welcome.
+  - பா. கார்த்தீஸ்வரன் is listed as **மதிப்பாய்வாளர்** (reviewer) instead of மேலாண்மை ஆசிரியர்.
 - To change any text, edit `index.html` directly. Each section is clearly marked by its heading.
 
 ## 4. Troubleshooting
