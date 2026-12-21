@@ -2,9 +2,9 @@
 
 **Live:** https://ertamilidhazh.github.io/Ertamilidhazh_Website/
 
-ஏர் தமிழ் இதழுக்கான நிலையான (static) இணையதளம். மாத இதழ்களின் PDF கோப்புகள் Google Drive கோப்புறையிலிருந்து ஒவ்வொரு 5 நிமிடத்திற்கும் தானாக இணையதளத்திற்கு நகலெடுக்கப்பட்டு, பக்கம் புரட்டும் (flip book) வடிவில் காட்டப்படும்.
+ஏர் தமிழ் இதழுக்கான நிலையான (static) இணையதளம். இதழ் மூன்று மாதங்களுக்கு ஒருமுறை (காலாண்டு) வெளிவரும். இதழ்களின் PDF கோப்புகள் Google Drive கோப்புறையிலிருந்து ஒவ்வொரு 5 நிமிடத்திற்கும் தானாக இணையதளத்திற்கு நகலெடுக்கப்பட்டு, பக்கம் புரட்டும் (flip book) வடிவில் காட்டப்படும்.
 
-A static website for Er Tamil Idhazh. A GitHub Action copies each month's issue PDF from a Google Drive folder into the site every 5 minutes. The site shows it as a page-turning flip book with a zoom-to-read view (slider, typed %, pinch, Ctrl/⌘ + scroll, double-tap, fit width / fit page). Visitors load everything from the website itself, so nothing depends on Google Drive while someone is reading.
+A static website for Er Tamil Idhazh, a quarterly magazine. A GitHub Action copies each issue's PDF from a Google Drive folder into the site every 5 minutes. The site shows it as a page-turning flip book with a zoom-to-read view (slider, typed %, pinch, Ctrl/⌘ + scroll, double-tap, fit width / fit page). Visitors load everything from the website itself, so nothing depends on Google Drive while someone is reading.
 
 ```
 (repository root = website root, served by GitHub Pages)
@@ -14,7 +14,7 @@ A static website for Er Tamil Idhazh. A GitHub Action copies each month's issue 
   scripts/sync_issues.py         copies new/changed PDFs from Drive, renders covers, removes deleted ones
   .github/workflows/sync-issues.yml   runs the sync every 5 minutes and on demand
   assets/js/config.js            Drive folder id
-  assets/js/drive.js             reads issues/issues.json, file-name → month parsing
+  assets/js/drive.js             reads issues/issues.json, file name → issue label
   assets/js/flipbook.js          flip-book + zoom viewer (PDF.js + StPageFlip), shared by both pages
   assets/js/home.js, reader.js   page scripts
   assets/css/style.css, assets/img/
@@ -22,9 +22,9 @@ A static website for Er Tamil Idhazh. A GitHub Action copies each month's issue 
 
 ---
 
-## 1. மாதந்தோறும் இதழ் பதிவேற்றுவது (Monthly upload)
+## 1. ஒவ்வொரு இதழையும் பதிவேற்றுவது (Uploading an issue)
 
-1. இதழின் PDF கோப்புக்கு இந்த வடிவில் பெயர் வையுங்கள்: **`ஆண்டு-மாதம்.pdf`**
+1. இதழின் PDF கோப்புக்கு இந்த வடிவில் பெயர் வையுங்கள்: **`ஆண்டு-மாதம்.pdf`** (மாதம் = இதழ் வெளியாகும் மாதம்)
    - `2026-12.pdf` → இணையதளத்தில் **டிசம்பர் 2026** எனக் காட்டும்
    - `2027-01 சிறப்பிதழ்.pdf` → **ஜனவரி 2027**, கீழே "சிறப்பிதழ்" எனக் குறிப்பு
 2. கோப்பை Google Drive-இல் உள்ள **Article Archive** கோப்புறையில் பதிவேற்றுங்கள்.
@@ -33,10 +33,11 @@ A static website for Er Tamil Idhazh. A GitHub Action copies each month's issue 
 குறிப்புகள்:
 - PDF அளவை **25 MB-க்குள்** வைத்தால் கைப்பேசியிலும் விரைவாகத் திறக்கும்.
 - ஒரு இதழை நீக்க, Drive-இலிருந்து அந்தக் கோப்பை நீக்குங்கள்; சுமார் 5–10 நிமிடங்களில் இணையதளத்திலிருந்தும் நீங்கும்.
-- ஒரு இதழைத் திருத்த, அதே பெயரில் புதிய PDF-ஐப் பதிவேற்றுங்கள் (பழையதை நீக்கிவிட்டு).
+- ஒரு இதழைத் திருத்த, Drive-இல் அந்தக் கோப்பின் மேல் வலது-கிளிக் → **File information → Manage versions → Upload new version**. இப்படிச் செய்தால் முன்பு பகிர்ந்த இணைப்புகள் தொடர்ந்து வேலை செய்யும். (நீக்கிவிட்டுப் புதிதாகப் பதிவேற்றினால் அந்த இணைப்புகள் வேலை செய்யாது.)
+- கோப்புறையை முழுவதும் காலியாக்க வேண்டாம்: முதலில் புதிய PDF-ஐப் பதிவேற்றி, பிறகு பழையதை நீக்குங்கள்.
 
 **English:**
-- Name the PDF `YYYY-MM.pdf`, optionally followed by a note (e.g. `2027-01 சிறப்பிதழ்.pdf`), and upload it to the Drive folder.
+- Name the PDF `YYYY-MM.pdf`, where MM is the month the issue comes out, optionally followed by a note (e.g. `2027-01 சிறப்பிதழ்.pdf`), and upload it to the Drive folder.
 - Usually within 5–10 minutes, the sync copies it into the site (deleting it from Drive removes it just as quickly). The newest issue opens as the flip book on the home page, and older issues are in the dropdown.
 - To publish immediately, open **Actions → Sync issues from Google Drive → Run workflow** on GitHub.
 
@@ -85,7 +86,10 @@ All text comes from `Er Idhazh 19-10-2026.docx`, with these later changes:
 - December 2026, on request:
   - The ₹200 submission fee was removed; the site now says submitting and publishing are free.
   - The submission box shows the monthly deadline (end of the second week) and that poetry collections are welcome.
-  - பா. கார்த்தீஸ்வரன் is listed as **மதிப்பாய்வாளர்** (reviewer) instead of மேலாண்மை ஆசிரியர்.
+- Late December 2026, on request:
+  - The magazine is now **quarterly**: the page title, descriptions, hero text and "Publishing frequency" say so. The monthly submission deadline was kept on purpose. The logo crest and `og-card.jpg` still read "ஏர் தமிழ் மாத இதழ்" in the artwork itself and need a redesign.
+  - பா. கார்த்தீஸ்வரன் was removed from the board (his photo too).
+  - Added as ஆசிரியர் குழு உறுப்பினர்: முனைவர் ஞா. செல்வராக்கு (Thiagarajar College, Madurai) and முனைவர் ச. தனலெட்சுமி (SFR College for Women, Sivakasi). Their phone numbers and emails were provided but, per the rule above, are not published.
 - To change any text, edit `index.html` directly. Each section is clearly marked by its heading.
 
 ## 4. Troubleshooting

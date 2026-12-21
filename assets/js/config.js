@@ -5,7 +5,7 @@
 // the Actions tab). No API key belongs in this file: the website is public.
 
 export const CONFIG = {
-  // Google Drive folder that holds the monthly issue PDFs.
+  // Google Drive folder that holds the issue PDFs.
   // Shared as "Anyone with the link → Viewer"; used for the "read in Drive" fallback link.
   FOLDER_ID: '1xZP665MnxgkRv113o1D-2g6--DwAEWgv',
 };

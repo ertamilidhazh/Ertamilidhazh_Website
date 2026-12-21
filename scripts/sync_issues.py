@@ -1,4 +1,4 @@
-"""Copy the monthly issue PDFs from the public Google Drive folder into issues/.
+"""Copy the issue PDFs from the public Google Drive folder into issues/.
 
 Runs in GitHub Actions (see .github/workflows/sync-issues.yml). The website then
 reads issues/issues.json and the PDFs from its own address, so visitors never

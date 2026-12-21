@@ -1,4 +1,4 @@
-// Reads the monthly issues that the "Sync issues from Google Drive" GitHub Action
+// Reads the issues that the "Sync issues from Google Drive" GitHub Action
 // copies from Drive into issues/ (see scripts/sync_issues.py). Everything loads
 // from this website's own address, so readers never depend on Google Drive.
 import { CONFIG } from './config.js';
