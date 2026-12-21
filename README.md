@@ -87,7 +87,8 @@ All text comes from `Er Idhazh 19-10-2026.docx`, with these later changes:
   - The ₹200 submission fee was removed; the site now says submitting and publishing are free.
   - The submission box shows the monthly deadline (end of the second week) and that poetry collections are welcome.
 - Late December 2026, on request:
-  - The magazine is now **quarterly**: the page title, descriptions, hero text and "Publishing frequency" say so. The monthly submission deadline was kept on purpose. The logo crest and `og-card.jpg` still read "ஏர் தமிழ் மாத இதழ்" in the artwork itself and need a redesign.
+  - The magazine is now **quarterly**: the page title, descriptions, hero text and "Publishing frequency" say so. The monthly submission deadline was kept on purpose.
+  - The logo ribbon now reads "ஏர் தமிழ் இதழ்" (the word மாத was taken out of the artwork and the other words re-centred). This applies to every crest size, the favicons, `apple-touch-icon.png` and `og-card.jpg`. `crest-512.png` is the master; the smaller files were made from it.
   - பா. கார்த்தீஸ்வரன் was removed from the board (his photo too).
   - Added as ஆசிரியர் குழு உறுப்பினர்: முனைவர் ஞா. செல்வராக்கு (Thiagarajar College, Madurai) and முனைவர் ச. தனலெட்சுமி (SFR College for Women, Sivakasi). Their phone numbers and emails were provided but, per the rule above, are not published.
 - To change any text, edit `index.html` directly. Each section is clearly marked by its heading.
