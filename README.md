@@ -91,6 +91,7 @@ All text comes from `Er Idhazh 19-10-2026.docx`, with these later changes:
   - The logo ribbon now reads "ஏர் தமிழ் இதழ்" (the word மாத was taken out of the artwork and the other words re-centred). This applies to every crest size, the favicons, `apple-touch-icon.png` and `og-card.jpg`. `crest-512.png` is the master; the smaller files were made from it.
   - பா. கார்த்தீஸ்வரன் was removed from the board (his photo too).
   - Added as ஆசிரியர் குழு உறுப்பினர்: முனைவர் ஞா. செல்வராக்கு (Thiagarajar College, Madurai) and முனைவர் ச. தனலெட்சுமி (SFR College for Women, Sivakasi). Their phone numbers and emails were provided but, per the rule above, are not published.
+  - திருமதி மு. காயத்ரி changed from மேலாண்மை ஆசிரியர் (managing editor) to ஆசிரியர் குழு உறுப்பினர். The board members are listed by qualification: doctorates (முனைவர்) first, then graduates. The board now has no managing editor.
 - To change any text, edit `index.html` directly. Each section is clearly marked by its heading.
 
 ## 4. Troubleshooting
