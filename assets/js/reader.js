@@ -12,7 +12,7 @@ async function init() {
   });
 
   const show = (issue) => {
-    document.title = `${issue.label} இதழ் – ஏர் தமிழ் இதழ்`;
+    document.title = `${issue.label} இதழ் – ஏர் காலாண்டு பன்னாட்டுத் தமிழ் இதழ்`;
     driveLink.href = issue.file;
     driveLink.hidden = false;
     viewer.open(issue);

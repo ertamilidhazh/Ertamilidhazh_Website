@@ -85,13 +85,18 @@ All text comes from `Er Idhazh 19-10-2026.docx`, with these later changes:
 - Subscription prices and the journal "type" line were removed on request (November 2026).
 - December 2026, on request:
   - The ₹200 submission fee was removed; the site now says submitting and publishing are free.
-  - The submission box shows the monthly deadline (end of the second week) and that poetry collections are welcome.
+  - The submission box shows the monthly deadline (end of the second week).
 - Late December 2026, on request:
   - The magazine is now **quarterly**: the page title, descriptions, hero text and "Publishing frequency" say so. The monthly submission deadline was kept on purpose.
   - The logo ribbon now reads "ஏர் தமிழ் இதழ்" (the word மாத was taken out of the artwork and the other words re-centred). This applies to every crest size, the favicons, `apple-touch-icon.png` and `og-card.jpg`. `crest-512.png` is the master; the smaller files were made from it.
   - பா. கார்த்தீஸ்வரன் was removed from the board (his photo too).
   - Added as ஆசிரியர் குழு உறுப்பினர்: முனைவர் ஞா. செல்வராக்கு (Thiagarajar College, Madurai) and முனைவர் ச. தனலெட்சுமி (SFR College for Women, Sivakasi). Their phone numbers and emails were provided but, per the rule above, are not published.
   - திருமதி மு. காயத்ரி changed from மேலாண்மை ஆசிரியர் (managing editor) to ஆசிரியர் குழு உறுப்பினர். The board members are listed by qualification: doctorates (முனைவர்) first, then graduates. The board now has no managing editor.
+- 23 December 2026, on request (handwritten note plus written list):
+  - The magazine's full name is now **ஏர் காலாண்டு பன்னாட்டுத் தமிழ் இதழ்**. It appears in the header (on two lines), the hero heading, the about text, the footer and the page titles of all three pages. The logo artwork still reads "ஏர் தமிழ் இதழ்"; the longer name does not fit on the ribbon.
+  - Articles must use a Unicode Tamil font. The guideline that named the 'Baamini' font now says யூனிகோட் (Unicode), and the submission box has a note: "கட்டுரையாளர்கள் கட்டுரைகளை யூனிகோட் (Unicode) எழுத்துருவில் அனுப்பவும்."
+  - The line saying poetry collections are welcome was removed from the submission box. "கவிதை மற்றும் படைப்பிலக்கியம்" is still listed among the topics the magazine covers.
+  - Board: முனைவர் ச. தனலெட்சுமி is துணை இணை ஆசிரியர்; முனைவர் பா. இரா. கவிதா moved to ஆசிரியர் குழு உறுப்பினர் (with முனைவர் ஞா. செல்வராக்கு); திருமதி மு. காயத்ரி is listed as மதிப்பாளர், last.
 - To change any text, edit `index.html` directly. Each section is clearly marked by its heading.
 
 ## 4. Troubleshooting

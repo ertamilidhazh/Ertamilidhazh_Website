@@ -92,14 +92,17 @@ a:hover { color: var(--paddy-600); text-decoration-thickness: 2px; }
 
 .skip-link {
   position: absolute;
-  left: 1rem; top: -4rem;
+  left: 1rem; top: 0;
   z-index: 100;
+  max-width: calc(100% - 2rem);
   padding: 0.6rem 1rem;
   background: var(--paddy-900);
   color: #fff;
   border-radius: 6px;
+  /* hidden above the page by its own height, however many lines it wraps to */
+  transform: translateY(-110%);
 }
-.skip-link:focus { top: 1rem; color: #fff; }
+.skip-link:focus { transform: translateY(1rem); color: #fff; }
 
 .wrap {
   width: 100%;
@@ -172,7 +175,11 @@ a:hover { color: var(--paddy-600); text-decoration-thickness: 2px; }
 }
 .brand:hover { color: var(--paddy-900); text-decoration: none; }
 .brand img { width: 88px; height: 88px; object-fit: contain; }
-.brand-name { font: 700 1.4rem/1.2 var(--font-display); white-space: nowrap; }
+.brand-name { font: 700 1.3rem/1.2 var(--font-display); }
+/* the full name sits on two lines: ஏர் காலாண்டு / பன்னாட்டுத் தமிழ் இதழ் */
+.brand-name > span { display: block; white-space: nowrap; }
+.brand picture { flex: none; }
+.nowrap { white-space: nowrap; }
 
 @media (max-width: 600px) {
   :root { --header-h: 80px; }
@@ -181,8 +188,15 @@ a:hover { color: var(--paddy-600); text-decoration-thickness: 2px; }
 
 @media (max-width: 420px) {
   .brand { gap: 0.5rem; }
-  .brand-name { font-size: 1.05rem; }
+  .brand-name { font-size: 0.92rem; }
   .nav-toggle .nav-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
+/* very narrow phones: smaller crest, and the name may take a third line */
+@media (max-width: 359px) {
+  .brand img { width: 52px; height: 52px; }
+  .brand-name { font-size: 0.88rem; }
+  .brand-name > span { white-space: normal; }
 }
 
 .nav-toggle {
@@ -263,7 +277,8 @@ a:hover { color: var(--paddy-600); text-decoration-thickness: 2px; }
   color: var(--paddy-700);
 }
 .hero-title .rest {
-  font-size: var(--step-3);
+  /* shrinks on phones so "பன்னாட்டுத் தமிழ் இதழ்" stays on one line */
+  font-size: min(var(--step-3), 6.8vw);
   line-height: 1.2;
   color: var(--paddy-900);
 }
@@ -649,16 +664,17 @@ a:hover { color: var(--paddy-600); text-decoration-thickness: 2px; }
   background: #fff;
 }
 .submit-box .sub-title { font-size: var(--step-1); }
-.deadline {
+.deadline,
+.font-note {
   margin-bottom: 1.25rem;
   padding: 1rem 1.15rem;
   border-left: 4px solid var(--sun);
   border-radius: 0 10px 10px 0;
   background: var(--wash);
 }
-.deadline p { margin: 0; }
-.deadline strong { color: var(--paddy-900); }
-.deadline .en { margin-top: 0.5rem; }
+.deadline p, .font-note p { margin: 0; }
+.deadline strong, .font-note strong { color: var(--paddy-900); }
+.deadline .en, .font-note .en { margin-top: 0.5rem; }
 .no-fee {
   margin: 0 0 1.75rem;
   padding-bottom: 1.25rem;
@@ -726,6 +742,9 @@ a:hover { color: var(--paddy-600); text-decoration-thickness: 2px; }
 
 @media (max-width: 600px) {
   .footer-brand img { width: 120px; height: 120px; }
+}
+@media (max-width: 359px) {
+  .footer-brand { flex-wrap: wrap; }
 }
 .footer-brand span { font-size: var(--step--1); }
 .site-footer small { font-size: var(--step--1); }
